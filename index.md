@@ -15,8 +15,10 @@ Short, practical cheat sheets for the languages these plugins support:
 
 - [PromQL functions](promql-functions)
 - [PromQL recipes and alert patterns](promql-recipes)
+- [PromQL vs LogQL](promql-vs-logql)
 - [KQL operators](kql-operators)
 - [KQL recipes and common patterns](kql-recipes)
+- [KQL vs SQL cheat sheet](kql-vs-sql)
 - [Tiltfile built-ins](tiltfile-api)
 - [Tiltfile recipes and common patterns](tilt-recipes)
 - [Writing CodeQL queries in a JetBrains IDE](codeql-in-jetbrains)
