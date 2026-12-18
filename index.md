@@ -16,6 +16,7 @@ Short, practical cheat sheets for the languages these plugins support:
 - [PromQL functions](promql-functions)
 - [PromQL recipes and alert patterns](promql-recipes)
 - [PromQL vs LogQL](promql-vs-logql)
+- [Testing Prometheus alert rules with promtool](promtool-test-rules)
 - [KQL operators](kql-operators)
 - [KQL recipes and common patterns](kql-recipes)
 - [KQL vs SQL cheat sheet](kql-vs-sql)
