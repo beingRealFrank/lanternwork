@@ -22,8 +22,10 @@ Short, practical cheat sheets for the languages these plugins support:
 - [KQL vs SQL cheat sheet](kql-vs-sql)
 - [Tiltfile built-ins](tiltfile-api)
 - [Tiltfile recipes and common patterns](tilt-recipes)
+- [Tilt live_update explained](tilt-live-update)
 - [Writing CodeQL queries in a JetBrains IDE](codeql-in-jetbrains)
 - [CodeQL query basics](codeql-query-basics)
+- [CodeQL taint tracking: sources, sinks, path queries](codeql-taint-tracking)
 
 ## Install
 
